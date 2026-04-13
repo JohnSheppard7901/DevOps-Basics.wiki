@@ -18,25 +18,24 @@ Containerization means bundling an application together with its entire runtime 
  
 A container includes:
  
-- **The application code**
+- **The application code**                                                                                                                           
   Your compiled program – for example the `.jar` file of your Spring Boot app or the `.dll` of your .NET app.
   This is the actual logic you wrote.
  
-- **The runtime**
+- **The runtime**                                                                                                                           
   The environment your code needs in order to execute at all.
   Your code is not a standalone program – it needs an interpreter or virtual machine to run on.
   A `.jar` file for example cannot run on its own, it needs the Java Runtime (JDK/JRE) to be installed.
   A `.dll` needs the .NET runtime. The container ships this runtime bundled with your app,
   so the host machine does not need to have it installed.
  
-- **Dependencies and libraries**
+- **Dependencies and libraries**                                                                                                                           
   Additional packages your code relies on that you did not write yourself.
   In .NET these are your NuGet packages, in Java/Spring Boot these are your Maven or Gradle dependencies
   (e.g. `Newtonsoft.Json`, `Spring Security`, `Entity Framework`).
   Without these, your code would not compile or run because it references code that lives in those packages.
  
-- **Configuration files**
-
+- **Configuration files**                                                                                                                           
   Settings your app needs at startup – for example which database to connect to,
   which port to listen on, or which log level to use.
   In .NET this is typically `appsettings.json`, in Spring Boot `application.properties` or `application.yml`.
